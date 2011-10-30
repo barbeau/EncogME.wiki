@@ -14,8 +14,8 @@ In this paper, we demonstrate through experimentation with a real cell phone tha
 
 ###Neural Networks and Limitations of Current Devices
 Artificial Neural Networks are a popular machine learning tool modeled after the behavior of neurons in the human brain [5].  Neural networks are able to exhibit intelligent behavior through a two-step process:  
-1. A model is built by learning desired behavior based on “training” data 
-2. “Unseen,” or new, data is evaluated by inputting it into the model and reading the calculated output.  
+1.A model is built by learning desired behavior based on “training” data 
+2.“Unseen,” or new, data is evaluated by inputting it into the model and reading the calculated output.  
 
 The training step allows a neural network to extract characteristics of each given instance of training data and learn the expected output for that instance.  After the model is trained, output can be given for new input data even if the new data doesn’t exactly match any of the previously seen training data.  Rather than acting simply as a lookup table, a neural network is able to provide a “close match” given the data with which it was trained.  Thus, neural networks can be used to roughly approximate any function within a certain error given enough training data.  This also allows neural networks to act as a classifier and categorize new test data.  One example of the use of neural networks as a classifier is handwriting recognition.  While a new handwritten character may not exactly match any of the training examples of that same character that was used to build the model, a neural network is still able to properly classify the new handwritten example and determine the closest match for that character. 
 
